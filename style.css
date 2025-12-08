@@ -1,230 +1,41 @@
-.Container{
-    height:max-content;
-    width:100vw;
-    border:2px solid black;   
+*{
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-family: sans-serif;
 }
 
-.Navbar{
-    height:70px;
-    width:100vw;
-    border-bottom:2px solid black;
-    background-color:rgb(154, 192, 196);  
-    /* lightsteelblue */
-    display:flex;
+.container{
+    width: 100%;
+    padding: 20px;
 }
 
-.logo{
-    font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
-    height:100%;
-    width:20vw;
-    display:flex;
-    align-items:center;
-    justify-content:center;
-    font-size: 2rem;
-}
-
-.searchBox{
-    width: 55vw;
-    height:100%;
-    border-bottom:2px solid black;
-    border-left: 2px solid black;
-    border-right: 2px solid black;
-    display:flex;
-}
-
-.locationlogo{
-    height: 100%;
-    width: 4vw;
-    border:1px solid black;
-    display: flex;
-    align-items:center;
-    justify-content: center;
-    color:red;
-}
-
-.seperator{
-    height: 100%;
-    width: 4vw;
-    background-color:red;
-    display:flex;
-    align-items:center;
-    justify-content:center;
-}
-
-.SearchLogo{
-    height:100%;
-    width:4vw;
-    display:flex;
-    align-items:center;
-    justify-content:center;
-}
-
-.SearchBoxInput{
-    width: 38vw;
-    height:100%;
-    display:flex;
-    align-items:center;
-    justify-content:center;
-}
-
-.SearchBoxInput input{
-    width:38vw;
-    height: 90%;
-}
-
-.LogINandSignUpContainer{
-    display:flex;
-    justify-content: space-evenly;
-    width:300px;
-}
-
-.LogIN{
-    display:flex;
-    align-items:center;
-    justify-content: center;
-
-}
-.LogIN:hover{
-    color:red;
-}
-.SignUP{
-    display:flex;
-    align-items:center;
-    justify-content: center;
-}
-.SignUP:hover{
-    color:red;
-}
-
-.TypeofOrder{  
-    height:70px;
-    width:100vw;
-    border-bottom:2px solid black;
-    background-color:rgb(229, 234, 235);  
-    /* lightsteelblue */
-    display:flex;
-    justify-content:space-evenly;
-    align-items:center;
-}
-
-.typeOfOrderOptions{
-    width:200px;
-    height:100%;
-    display:flex;
-    align-items:center;
-    justify-content:center;
-}
-
-.typeOfOrderOptions:hover{
-    background-color: white;
-}
-
-.cards{
-    height:280px;
-    width:300px;
-    border:2px solid rgb(85, 212, 228);
-}
-
-.cards:hover{
-    border:2px solid rgb(3, 32, 129);
+.box{
+    background: lightblue;
+    padding: 20px;
+    font-size: 1.5rem;
+    margin-bottom: 20px;
+    text-align: center;
+    border-radius: 10px;
 }
 
 
-.SomeFamousDishes{
-    display:flex;
-    align-items:center; 
-    justify-content: space-evenly;
-    flex-wrap:wrap;
-    border:2px solid blue; 
-    height: 800px;
-    width:95vw; 
-    margin-left:30px;
-}
-#Chowmin{
-    width:300px;
-    height:200px;
-    /* background-size: cover; */
+@media(min-width: 600px){
+    .container{
+        display: flex;
+        gap: 20px;
+    }
+
+    .box{
+        width: 50%;
+        margin-bottom: 0;
+    }
 }
 
-.FirstRowAboutdish{
-    display:flex;
-    justify-content: space-between;
-}
-.SecondRowAboutDish{
-    display:flex;
-    justify-content: space-between;
+@media(min-width: 1000px){
+    .box{
+        font-size: 2rem;
+        padding: 40px;
+    }
 }
 
-.ThirdRowAboutDish{
-     display:flex;
-    justify-content: space-between;
-    color:rgb(8, 45, 206);
-}
-.NameOfDish{
-    font-weight: bolder;
-}
-
-.Rating{
-    color:green;
-    font-size:large;
-}
-
-.Footer{
-    width:1126.73px;
-    height:480px;
-    margin-bottom:20px;
-    border:2px solid black;
-    background-color:rgb(154, 192, 196);
-    margin-left:30px;
-
-}
-
-.fortemperaryUse{
-    margin-top:20px;
-    margin-bottom:20px;
-}
-
-.AboutDishContainer{   
-    display:flex;
-    flex-direction:column;
-    justify-content:space-evenly;
-    padding:3px;
-}
-
-#Manchurian{
-    width:300px;
-    height:200px;
-
-}
-/* #Dosha{
-    width:300px;
-    height:200px;
-} */
-
-.fooditempics{
-    width:300px;
-    height:200px;
-
-}
-
-.Footer2ndcontent{
-    display:flex;
-    justify-content: space-between;
-    margin-left : 20px;
-}
-
-.classbold{
-    font-weight:bold;
-}
-
-.BelowFooter{
-    height:60px;
-
-    width:1126.73px;
-    margin-left:30px;
-    border-top: 2px solid black;
-    display:flex;
-    align-items:center;
-    justify-content: center;
-
-}
